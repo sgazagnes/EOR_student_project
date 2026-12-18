@@ -1,0 +1,30 @@
+# 21cmFAST / HDF5 simulation cache (very large files)
+_cache/
+*.h5
+*.hdf5
+
+# Large FITS simulation data
+*.fits
+Example_simulation_data/
+
+# Archives
+*.zip
+*.tar.gz
+
+# External repository (clone of https://github.com/sgazagnes/disccofan)
+disccofan/
+
+# Jupyter / Lab temporary files
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
